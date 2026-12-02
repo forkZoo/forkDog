@@ -6175,6 +6175,22 @@
         "special": "shadow"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-02T18:54:02.718431",
+      "dna_hash": "fc6c2af2087dddd7",
+      "generation": 1,
+      "mutation_count": 47,
+      "rarity_score": 30.0,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "neutral",
+        "accessory": "sunglasses",
+        "pattern": "solid",
+        "background": "mountains",
+        "special": "shadow"
+      },
+      "story": "Your dog evolved! Changes: pattern: hearts \u2192 solid"
     }
   ]
 }
