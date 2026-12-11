@@ -1,9 +1,9 @@
 {
-  "dna_hash": "dc764881b843fc3c",
+  "dna_hash": "aaac6b9d890245b8",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 52,
-  "rarity_score": 43.333333333333336,
+  "mutation_count": 53,
+  "rarity_score": 48.333333333333336,
   "parent_id": null,
   "traits": {
     "body_color": {
@@ -27,9 +27,9 @@
       "rarity": "legendary"
     },
     "special": {
-      "value": "shadow",
-      "rarity": "uncommon"
+      "value": "aura",
+      "rarity": "rare"
     }
   },
-  "last_updated": "2026-12-10T11:52:02.793360"
+  "last_updated": "2026-12-11T12:35:50.716211"
 }
