@@ -6335,6 +6335,22 @@
         "special": "aura"
       },
       "story": "Your dog evolved! Changes: special: shadow \u2192 aura"
+    },
+    {
+      "timestamp": "2026-12-12T12:46:20.714477",
+      "dna_hash": "786eca41b8f8d0f5",
+      "generation": 1,
+      "mutation_count": 55,
+      "rarity_score": 50.0,
+      "traits": {
+        "body_color": "rainbow",
+        "face_expression": "neutral",
+        "accessory": "sunglasses",
+        "pattern": "diamonds",
+        "background": "multiverse",
+        "special": "aura"
+      },
+      "story": "Your dog evolved! Changes: pattern: solid \u2192 diamonds"
     }
   ]
 }
