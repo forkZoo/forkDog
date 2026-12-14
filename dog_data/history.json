@@ -6367,6 +6367,22 @@
         "special": "aura"
       },
       "story": "Your dog evolved! Changes: face_expression: neutral \u2192 sleepy"
+    },
+    {
+      "timestamp": "2026-12-14T11:19:37.558748",
+      "dna_hash": "90154b38dc0710ab",
+      "generation": 1,
+      "mutation_count": 57,
+      "rarity_score": 50.0,
+      "traits": {
+        "body_color": "rainbow",
+        "face_expression": "sleepy",
+        "accessory": "sunglasses",
+        "pattern": "diamonds",
+        "background": "multiverse",
+        "special": "aura"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
