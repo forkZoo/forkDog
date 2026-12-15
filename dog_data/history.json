@@ -6383,6 +6383,22 @@
         "special": "aura"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-15T17:22:23.877675",
+      "dna_hash": "90154b38dc0710ab",
+      "generation": 1,
+      "mutation_count": 57,
+      "rarity_score": 50.0,
+      "traits": {
+        "body_color": "rainbow",
+        "face_expression": "sleepy",
+        "accessory": "sunglasses",
+        "pattern": "diamonds",
+        "background": "multiverse",
+        "special": "aura"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
