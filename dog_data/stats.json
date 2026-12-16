@@ -1,8 +1,8 @@
 {
-  "dna_hash": "90154b38dc0710ab",
+  "dna_hash": "251bcf48805e564e",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 57,
+  "mutation_count": 58,
   "rarity_score": 50.0,
   "parent_id": null,
   "traits": {
@@ -15,7 +15,7 @@
       "rarity": "common"
     },
     "accessory": {
-      "value": "sunglasses",
+      "value": "crown",
       "rarity": "uncommon"
     },
     "pattern": {
@@ -31,5 +31,5 @@
       "rarity": "rare"
     }
   },
-  "last_updated": "2026-12-15T17:22:23.876555"
+  "last_updated": "2026-12-16T10:28:09.346775"
 }
