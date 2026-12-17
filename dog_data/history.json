@@ -6415,6 +6415,22 @@
         "special": "aura"
       },
       "story": "Your dog evolved! Changes: accessory: sunglasses \u2192 crown"
+    },
+    {
+      "timestamp": "2026-12-17T03:45:19.360256",
+      "dna_hash": "251bcf48805e564e",
+      "generation": 1,
+      "mutation_count": 58,
+      "rarity_score": 50.0,
+      "traits": {
+        "body_color": "rainbow",
+        "face_expression": "sleepy",
+        "accessory": "crown",
+        "pattern": "diamonds",
+        "background": "multiverse",
+        "special": "aura"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
