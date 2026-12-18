@@ -1,13 +1,13 @@
 {
-  "dna_hash": "251bcf48805e564e",
+  "dna_hash": "be6ce3daf33091f5",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 58,
-  "rarity_score": 50.0,
+  "mutation_count": 61,
+  "rarity_score": 41.66666666666667,
   "parent_id": null,
   "traits": {
     "body_color": {
-      "value": "rainbow",
+      "value": "crystal",
       "rarity": "legendary"
     },
     "face_expression": {
@@ -23,13 +23,13 @@
       "rarity": "uncommon"
     },
     "background": {
-      "value": "multiverse",
-      "rarity": "legendary"
+      "value": "volcano",
+      "rarity": "rare"
     },
     "special": {
-      "value": "aura",
+      "value": "energy",
       "rarity": "rare"
     }
   },
-  "last_updated": "2026-12-17T03:45:19.358684"
+  "last_updated": "2026-12-18T02:58:37.018352"
 }

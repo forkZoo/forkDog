@@ -6431,6 +6431,22 @@
         "special": "aura"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-18T02:58:37.020030",
+      "dna_hash": "be6ce3daf33091f5",
+      "generation": 1,
+      "mutation_count": 61,
+      "rarity_score": 41.66666666666667,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "sleepy",
+        "accessory": "crown",
+        "pattern": "diamonds",
+        "background": "volcano",
+        "special": "energy"
+      },
+      "story": "Your dog evolved! Changes: body_color: rainbow \u2192 crystal, background: multiverse \u2192 volcano, special: aura \u2192 energy"
     }
   ]
 }
