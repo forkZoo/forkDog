@@ -6447,6 +6447,22 @@
         "special": "energy"
       },
       "story": "Your dog evolved! Changes: body_color: rainbow \u2192 crystal, background: multiverse \u2192 volcano, special: aura \u2192 energy"
+    },
+    {
+      "timestamp": "2026-12-19T02:55:36.049335",
+      "dna_hash": "b7d04d8ba554d011",
+      "generation": 1,
+      "mutation_count": 63,
+      "rarity_score": 41.66666666666667,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "sleepy",
+        "accessory": "crown",
+        "pattern": "stars",
+        "background": "volcano",
+        "special": "aura"
+      },
+      "story": "Your dog evolved! Changes: pattern: diamonds \u2192 stars, special: energy \u2192 aura"
     }
   ]
 }
