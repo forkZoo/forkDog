@@ -6479,6 +6479,22 @@
         "special": "aura"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-21T02:56:01.519657",
+      "dna_hash": "962d332ebb97083d",
+      "generation": 1,
+      "mutation_count": 66,
+      "rarity_score": 36.666666666666664,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "sleepy",
+        "accessory": "crown",
+        "pattern": "stars",
+        "background": "volcano",
+        "special": "shadow"
+      },
+      "story": "Your dog evolved! Changes: body_color: crystal \u2192 galaxy, special: aura \u2192 shadow"
     }
   ]
 }
