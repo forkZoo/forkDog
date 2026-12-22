@@ -1,9 +1,9 @@
 {
-  "dna_hash": "962d332ebb97083d",
+  "dna_hash": "7d06722f033fb30b",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 66,
-  "rarity_score": 36.666666666666664,
+  "mutation_count": 68,
+  "rarity_score": 35.0,
   "parent_id": null,
   "traits": {
     "body_color": {
@@ -15,12 +15,12 @@
       "rarity": "common"
     },
     "accessory": {
-      "value": "crown",
+      "value": "headphones",
       "rarity": "uncommon"
     },
     "pattern": {
-      "value": "stars",
-      "rarity": "uncommon"
+      "value": "solid",
+      "rarity": "common"
     },
     "background": {
       "value": "volcano",
@@ -31,5 +31,5 @@
       "rarity": "uncommon"
     }
   },
-  "last_updated": "2026-12-21T02:56:01.518578"
+  "last_updated": "2026-12-22T04:40:47.766300"
 }
