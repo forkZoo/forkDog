@@ -6511,6 +6511,22 @@
         "special": "shadow"
       },
       "story": "Your dog evolved! Changes: accessory: crown \u2192 headphones, pattern: stars \u2192 solid"
+    },
+    {
+      "timestamp": "2026-12-23T03:52:41.907304",
+      "dna_hash": "7d06722f033fb30b",
+      "generation": 1,
+      "mutation_count": 68,
+      "rarity_score": 35.0,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "sleepy",
+        "accessory": "headphones",
+        "pattern": "solid",
+        "background": "volcano",
+        "special": "shadow"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
