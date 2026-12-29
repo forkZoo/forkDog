@@ -6607,6 +6607,22 @@
         "special": "shadow"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-29T05:07:56.241591",
+      "dna_hash": "dd00baa1a0a24ed0",
+      "generation": 1,
+      "mutation_count": 70,
+      "rarity_score": 35.0,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "sleepy",
+        "accessory": "headphones",
+        "pattern": "solid",
+        "background": "volcano",
+        "special": "sparkles"
+      },
+      "story": "Your dog evolved! Changes: special: shadow \u2192 sparkles"
     }
   ]
 }
