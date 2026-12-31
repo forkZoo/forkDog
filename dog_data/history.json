@@ -6639,6 +6639,22 @@
         "special": "sparkles"
       },
       "story": "Your dog evolved! Changes: accessory: headphones \u2192 crown"
+    },
+    {
+      "timestamp": "2026-12-31T04:06:19.126949",
+      "dna_hash": "9963d1a69558e585",
+      "generation": 1,
+      "mutation_count": 72,
+      "rarity_score": 35.0,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "sleepy",
+        "accessory": "crown",
+        "pattern": "solid",
+        "background": "volcano",
+        "special": "sparkles"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
