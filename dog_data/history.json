@@ -6655,6 +6655,22 @@
         "special": "sparkles"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2027-01-01T04:24:48.651726",
+      "dna_hash": "9963d1a69558e585",
+      "generation": 1,
+      "mutation_count": 72,
+      "rarity_score": 35.0,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "sleepy",
+        "accessory": "crown",
+        "pattern": "solid",
+        "background": "volcano",
+        "special": "sparkles"
+      },
+      "story": "Your dog rested today. No visible changes."
     }
   ]
 }
