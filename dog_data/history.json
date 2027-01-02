@@ -6671,6 +6671,22 @@
         "special": "sparkles"
       },
       "story": "Your dog rested today. No visible changes."
+    },
+    {
+      "timestamp": "2027-01-02T03:54:46.476958",
+      "dna_hash": "dbe3c3e21848dfdf",
+      "generation": 1,
+      "mutation_count": 73,
+      "rarity_score": 35.0,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "sleepy",
+        "accessory": "crown",
+        "pattern": "stripes",
+        "background": "volcano",
+        "special": "sparkles"
+      },
+      "story": "Your dog evolved! Changes: pattern: solid \u2192 stripes"
     }
   ]
 }
